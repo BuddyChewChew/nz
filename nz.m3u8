@@ -19,7 +19,7 @@ https://i.mjh.nz/.r/firstlight.m3u8
 https://i.mjh.nz/.r/hope-channel.m3u8
 #EXTINF:-1 tvg-id="mjh-maori-tv" tvg-name="Whakaata Māori" tvg-logo="https://i.mjh.nz/.images/maori-tv.png" tvg-chno="5" group-title="NZ",Whakaata Māori
 https://i.mjh.nz/.r/maori-tv.m3u8
-#EXTINF:-1 tvg-id="mjh-mood-1286" tvg-name="Big Rig" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1744244778333.png" group-title="NZ",Big Rig
+#EXTINF:-1 tvg-id="mjh-mood-1286" tvg-name="Wildflower" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1796033565490623324.png" group-title="NZ",Wildflower
 https://i.mjh.nz/.r/mood-1286.m3u8
 #EXTINF:-1 tvg-id="mjh-mood-1287" tvg-name="The Groat" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1743730111010.png" group-title="NZ",The Groat
 https://i.mjh.nz/.r/mood-1287.m3u8
