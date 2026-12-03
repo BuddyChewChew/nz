@@ -255,7 +255,9 @@ https://i.mjh.nz/.r/married-at-first-sight-fast.m3u8
 https://i.mjh.nz/.r/medicalnrescue-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-mightymachines-fast" tvg-name="Mighty Machines" tvg-logo="https://i.mjh.nz/.images/auto-mightymachines-fast-0fa14e.png" group-title="NZAU",Mighty Machines
 https://i.mjh.nz/.r/mightymachines-fast.m3u8
-#EXTINF:-1 tvg-id="mjh-mood-1286" tvg-name="Wildflower" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1796033565490623324.png" group-title="NZAU",Wildflower
+#EXTINF:-1 tvg-id="mjh-misc515-fast" tvg-name="WSL Championship Tour" tvg-logo="https://i.mjh.nz/.images/auto-misc515-fast-8f17fe.png" group-title="NZAU",WSL Championship Tour
+https://i.mjh.nz/.r/misc515-fast.m3u8
+#EXTINF:-1 tvg-id="mjh-mood-1286" tvg-name="Wildflower" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1796033565490623324.png" tvg-chno="39" group-title="NZAU",Wildflower
 https://i.mjh.nz/.r/mood-1286.m3u8
 #EXTINF:-1 tvg-id="mjh-mood-1287" tvg-name="The Groat" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1743730111010.png" group-title="NZAU",The Groat
 https://i.mjh.nz/.r/mood-1287.m3u8
@@ -405,8 +407,6 @@ https://i.mjh.nz/.r/tvnz-duke.mpd
 https://i.mjh.nz/.r/wairarapa-tv.m3u8
 #EXTINF:-1 tvg-id="mjh-waterrats-fast" tvg-name="Water Rats" tvg-logo="https://i.mjh.nz/.images/auto-waterrats-fast-428228.png" group-title="NZAU",Water Rats
 https://i.mjh.nz/.r/waterrats-fast.m3u8
-#EXTINF:-1 tvg-id="mjh-wildflower" tvg-name="Wildflower" tvg-logo="" tvg-chno="39" group-title="NZAU",Wildflower
-https://i.mjh.nz/.r/wildflower.m3u8
 #EXTINF:-1 tvg-id="mjh-winnersnlosers-fast" tvg-name="Winners & Losers" tvg-logo="https://i.mjh.nz/.images/auto-winnersnlosers-fast-a59958.png" group-title="NZAU",Winners & Losers
 https://i.mjh.nz/.r/winnersnlosers-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-wnbl-202627-fast" tvg-name="WNBL 2026/27" tvg-logo="https://imageresizer.static9.net.au/SBz7DKoMTTXJvmj-XGrjU093es0=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F800206%2Fwnbl_squircle.png" group-title="NZAU",WNBL 2026/27
