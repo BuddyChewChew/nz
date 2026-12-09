@@ -281,6 +281,8 @@ https://i.mjh.nz/.r/racing-fast.m3u8
 https://i.mjh.nz/.r/racingwa-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-real-emergency-fast" tvg-name="Real Emergency" tvg-logo="https://imageresizer.static9.net.au/mEHWZZQZMecm6LaCcdOvOqgSn0Q=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F10%2F726130%2Frealemergencysquircle.png" group-title="NZAU",Real Emergency
 https://i.mjh.nz/.r/real-emergency-fast.m3u8
+#EXTINF:-1 tvg-id="mjh-real-renovations-fast" tvg-name="Real Renovations" tvg-logo="https://imageresizer.static9.net.au/-eeHmuTqh2lc4Vl-2mr5MmveXDI=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F810508%2Frealrenovations_squircle.png" group-title="NZAU",Real Renovations
+https://i.mjh.nz/.r/real-renovations-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-redbull-tv" tvg-name="Redbull TV" tvg-logo="https://i.mjh.nz/.images/redbull-tv.png" group-title="NZAU",Redbull TV
 https://i.mjh.nz/.r/redbull-tv.m3u8
 #EXTINF:-1 tvg-id="mjh-rush-nsw" tvg-name="9Rush" tvg-logo="https://imageresizer.static9.net.au/5B2ZDlD8Ji6dCecGQEfwy2U2m4Y=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F03%2F574473%2F9rush.png" tvg-chno="96" group-title="NZAU",9Rush
