@@ -57,6 +57,8 @@ https://i.mjh.nz/.r/anglersparadise-fast.m3u8
 https://i.mjh.nz/.r/art-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-ausbiz-fast" tvg-name="ausbiz" tvg-logo="https://i.mjh.nz/.images/auto-ausbiz-fast-b12203.png" group-title="NZAU",ausbiz
 https://i.mjh.nz/.r/ausbiz-fast.m3u8
+#EXTINF:-1 tvg-id="mjh-aussietreasurehunters-fast" tvg-name="Aussie Treasure Hunters" tvg-logo="https://i.mjh.nz/.images/auto-aussietreasurehunters-fast-aaabcf.png" group-title="NZAU",Aussie Treasure Hunters
+https://i.mjh.nz/.r/aussietreasurehunters-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-bbc-news" tvg-name="BBC News" tvg-logo="https://i.mjh.nz/.images/bbc-news.png" group-title="NZAU",BBC News
 https://i.mjh.nz/.r/bbc-news.m3u8
 #EXTINF:-1 tvg-id="mjh-bbc-news-fast" tvg-name="BBC News" tvg-logo="https://imageresizer.static9.net.au/85c0UKHMSSRPXJ2MJ2PXqvUcXok=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F03%2F763537%2Fbbc_squircle.png" group-title="NZAU",BBC News
@@ -263,6 +265,8 @@ https://i.mjh.nz/.r/sky-racing-2.m3u8
 https://i.mjh.nz/.r/sky-racing-thoroughbred.m3u8
 #EXTINF:-1 tvg-id="mjh-snowy-mountains" tvg-name="Snowy Mountains Television" tvg-logo="https://i.mjh.nz/.images/smtv.png" group-title="NZAU",Snowy Mountains Television
 https://i.mjh.nz/.r/snowy-mountains.m3u8
+#EXTINF:-1 tvg-id="mjh-sonsanddaughters-fast" tvg-name="Sons and Daughters" tvg-logo="https://i.mjh.nz/.images/auto-sonsanddaughters-fast-c3a598.png" group-title="NZAU",Sons and Daughters
+https://i.mjh.nz/.r/sonsanddaughters-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-surveillancecentral-fast" tvg-name="Surveillance Central" tvg-logo="https://i.mjh.nz/.images/auto-surveillancecentral-fast-4eeefa.png" group-title="NZAU",Surveillance Central
 https://i.mjh.nz/.r/surveillancecentral-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-taronga-247-fast" tvg-name="Taronga 24/7" tvg-logo="https://imageresizer.static9.net.au/HvEyaXfq57tpzSGiLjqejGDiyA8=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F06%2F779914%2Ftaronga_squircle.png" group-title="NZAU",Taronga 24/7
