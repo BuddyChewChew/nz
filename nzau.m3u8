@@ -143,6 +143,8 @@ https://i.mjh.nz/.r/life-nsw.m3u8
 https://i.mjh.nz/.r/livgolfreplays-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-lmn-fast" tvg-name="LMN" tvg-logo="https://imageresizer.static9.net.au/pEZzrJfH9LZQzOaS0IYXJ0TGXjA=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F804379%2Fgroup-61765.png" group-title="NZAU",LMN
 https://i.mjh.nz/.r/lmn-fast.m3u8
+#EXTINF:-1 tvg-id="mjh-love-island-australia-fast" tvg-name="Love Island Australia" tvg-logo="https://imageresizer.static9.net.au/2wVjtPThoIycdpQhx7dYEgqt1p0=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F03%2F573559%2Flive-event-generic.png" group-title="NZAU",Love Island Australia
+https://i.mjh.nz/.r/love-island-australia-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-maori-tv" tvg-name="Whakaata Māori" tvg-logo="https://i.mjh.nz/.images/maori-tv.png" tvg-chno="5" group-title="NZAU",Whakaata Māori
 https://i.mjh.nz/.r/maori-tv.m3u8
 #EXTINF:-1 tvg-id="mjh-married-at-first-sight-fast" tvg-name="Married At First Sight" tvg-logo="https://imageresizer.static9.net.au/OCF69HZLp4AWm0cGB8bvgx4U8mQ=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F04%2F585176%2Fsquircle_mafs.png" group-title="NZAU",Married At First Sight
