@@ -369,8 +369,6 @@ https://i.mjh.nz/.r/snowy-mountains.m3u8
 https://i.mjh.nz/.r/sonsanddaughters-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-surveillancecentral-fast" tvg-name="Surveillance Central" tvg-logo="https://i.mjh.nz/.images/auto-surveillancecentral-fast-4eeefa.png" group-title="NZAU",Surveillance Central
 https://i.mjh.nz/.r/surveillancecentral-fast.m3u8
-#EXTINF:-1 tvg-id="mjh-sydney-hobart-yacht-race-2026-fast" tvg-name="Sydney Hobart Yacht Race 2026" tvg-logo="https://imageresizer.static9.net.au/pQXfDZ1_ptFMhh7IqkHhF_RP0IU=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F812829%2Frolexsydneyhobart_squircle.png" group-title="NZAU",Sydney Hobart Yacht Race 2026
-https://i.mjh.nz/.r/sydney-hobart-yacht-race-2026-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-taronga-247-fast" tvg-name="Taronga 24/7" tvg-logo="https://imageresizer.static9.net.au/HvEyaXfq57tpzSGiLjqejGDiyA8=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F06%2F779914%2Ftaronga_squircle.png" group-title="NZAU",Taronga 24/7
 https://i.mjh.nz/.r/taronga-247-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-te-reo" tvg-name="Te Reo" tvg-logo="https://i.mjh.nz/.images/te-reo.png" tvg-chno="10" group-title="NZAU",Te Reo
